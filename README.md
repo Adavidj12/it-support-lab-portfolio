@@ -6,6 +6,12 @@
 
 I believe that knowing the theory is not enough. I have been building my practical IT support skills through hands-on service desk simulations, learning to approach each incident carefully, verify the outcome and document the work. This portfolio brings together my completed SysDesks training projects.
 
+## Full incident evidence
+
+**[View the complete 31-ticket casebook with screenshots →](TICKET-CASEBOOK.md)**
+
+Each ticket has an individual record of the problem, technical focus, recorded outcome and completion note, with 29 permanent-resolution codes and 2 appropriate security escalations. The casebook also includes cropped proof of the 31 zero-fault completions and selected closeout notes, plus certificate verification links. Where a note does not document exact steps, that limitation is stated.
+
 ## Training results
 
 | Measure | Result |
