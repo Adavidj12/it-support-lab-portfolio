@@ -2,7 +2,7 @@
 
 **David J | SysDesks hands-on IT support simulations**
 
-This is a ticket-by-ticket record of my completed training incidents, not a claim of employment or client work. Each entry uses a paraphrased problem description and the outcome recorded in the completed ticket. I reviewed all 31 individual ticket records on 27 December 2026.
+This is a ticket-by-ticket record of my completed training incidents, not a claim of employment or client work. Each entry uses a paraphrased problem description and the outcome recorded in the completed ticket. All 31 individual ticket records were reviewed on 27 December 2026.
 
 ## Evidence at a glance
 
